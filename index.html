@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>日本語読解実験</title>
+<script src="https://unpkg.com/jspsych@7.3.4"></script>
+<script src="https://unpkg.com/@jspsych/plugin-html-button-response@1.1.3"></script>
+<link href="https://unpkg.com/jspsych@7.3.4/css/jspsych.css" rel="stylesheet">
+<style>
+  /* jsPsych全体の余白を最小に */
+  .jspsych-content { max-width: 1000px !important; }
+  .jspsych-content-wrapper { padding: 8px !important; }
+
+  /* 2カラム：刺激(左)＋ボタン群(右) */
+  .jspsych-btn-group {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    flex: 0 0 42% !important;
+    padding: 10px 14px !important;
+    gap: 7px !important;
+  }
+
+  /* 各試行のラッパーをflexに */
+  #jspsych-html-button-response-stimulus {
+    flex: 1 1 54%;
+    padding-right: 10px;
+  }
+
+  /* 読解本文 */
+  .reading-box {
+    font-size: 14.5px;
+    line-height: 1.95;
+    text-align: left;
+    padding: 16px 20px;
+    background: #fafafa;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    height: 78vh;
+    overflow-y: auto;
+  }
+  .reading-box p { margin: 0 0 12px; }
+  .reading-box rt { font-size: 9px; color: #666; }
+
+  /* 質問文 */
+  .q-text {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    text-align: left;
+  }
+
+  /* 選択肢ボタン */
+  .jspsych-btn-group button {
+    text-align: left !important;
+    padding: 10px 13px !important;
+    font-size: 14.5px !important;
+    line-height: 1.45 !important;
+    border: 1px solid #ccc !important;
+    border-radius: 6px !important;
+    background: #fff !important;
+    cursor: pointer !important;
+    margin: 0 !important;
+  }
+  .jspsych-btn-group button:hover { background: #eef !important; }
+</style>
+</head>
+<body></body>
+<script src="experiment.js"></script>
+</html>
